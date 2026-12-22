@@ -21,7 +21,7 @@ async function sendTestEmail() {
 
     const info = await transporter.sendMail({
       from: `"SMTP Test" <${process.env.GMAIL_USER}>`,
-      to: "ffkannapi74@gmail.com",
+      to: "websinarodistribution@gmail.com",
       subject: "Gmail SMTP Test - Successful",
       text: `
 Hello!
